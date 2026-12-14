@@ -2,6 +2,8 @@
 
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)
+
+本项目的官网卡片：[FastCP](https://www.hequbing.com/#p-fastcp)
 [English](#english) | [中文](#中文)
 
 <p align="center">
@@ -158,3 +160,13 @@ make build-all    # Cross-compile win/mac/linux
 ## License
 
 Apache 2.0
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [Redline 文件工作台](https://github.com/dongsheng123132/redline): 预览多种文件、圈选标注，选择 AI 处理，再逐处对照新产物。当前为早期工作台，保留源文件。
+- [Open365](https://github.com/dongsheng123132/Open365): 公开源码的 Windows 维护工具，围绕清理、启动项与网络问题提供可查看的操作。
+- [U-Claw 虾盘](https://github.com/dongsheng123132/u-claw): 便携 U 盘工作空间，让配置、记忆与会话随身带走。公开源码，持续迭代。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-fastcp)。
